@@ -1,0 +1,794 @@
+<!DOCTYPE html><html class="writer-html5" lang="en"><head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="author" content="CIDR"><link rel="canonical" href="https://gstt-cidr.github.io/network_hub/changelog/">
+      <link rel="shortcut icon" href="../img/favicon.ico">
+    <title>Changelog - CIDR Metagenomics Hub</title>
+    <link rel="stylesheet" href="../css/theme.css">
+    <link rel="stylesheet" href="../css/theme_extra.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css">
+        <link href="../assets/_mkdocstrings.css" rel="stylesheet">
+        <link href="../assets/js/jquery-jvectormap.css" rel="stylesheet">
+        <link href="../assets/stylesheets/width.css" rel="stylesheet">
+        <link href="https://cdn.datatables.net/2.2.2/css/dataTables.dataTables.min.css" rel="stylesheet">
+        <link href="../stylesheets/genome-database.css" rel="stylesheet">
+        <link href="../stylesheets/custom.css" rel="stylesheet">
+        <link href="../css/version-select.css" rel="stylesheet">
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Changelog";
+        var mkdocs_page_input_path = "changelog.md";
+        var mkdocs_page_url = "/network_hub/changelog/";
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+<link href="../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
+            html.glightbox-open { overflow: initial; height: 100%; }
+            .gslide-title { margin-top: 0px; user-select: text; }
+            .gslide-desc { color: #666; user-select: text; }
+            .gslide-image img { background: white; }
+        </style></head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> CIDR Metagenomics Hub
+        </a>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption"><span class="caption-text">Introduction</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="..">Clinical metagenomics</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Additional resources</span></p>
+              <ul class="current">
+                  <li class="toctree-l1"><a class="reference internal" href="../panmetagenomics_protocol/">Lab protocols</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../clinical_interpretation/">Clinical evaluation SOP</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../validation_outline/">Validation outline</a>
+                  </li>
+                  <li class="toctree-l1 current"><a class="reference internal current" href="#">Changelog</a>
+    <ul class="current">
+    </ul>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Bioinformatics</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../bioinformatics_outline/">Overview</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../bioinformatics_install/">Installation and validation</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal">Launching a sequencing experiment and analysis</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../running_metagenomics_workflow/">Starting a MinKNOW experiment</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../running_metagenomics_workflow_gourami/">Starting a Gourami experiment</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../anonymisation/">Anonymising specimen data</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal">Orthogonal analysis</a>
+    <ul>
+                <li class="toctree-l2"><a class="reference internal" href="../running_organism_query/">Running organism queries</a>
+                </li>
+                <li class="toctree-l2"><a class="reference internal" href="../interpreting_query/">Interpreting organism query results</a>
+                </li>
+    </ul>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../limitations/">Limitations and bugs</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../mSCAPE_integration/">Uploading to mSCAPE</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../summary_report/">Summary report</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Additional information</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../technical_information/">Technical descriptions</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../genome_database/">Metagenomics sequence database</a>
+                  </li>
+              </ul>
+              <p class="caption"><span class="caption-text">Frequently asked questions</span></p>
+              <ul>
+                  <li class="toctree-l1"><a class="reference internal" href="../faq/">FAQ</a>
+                  </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">CIDR Metagenomics Hub</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+          <li class="breadcrumb-item">Additional resources</li>
+      <li class="breadcrumb-item active">Changelog</li>
+    <li class="wy-breadcrumbs-aside">
+          <a href="https://github.com/GSTT-CIDR/network_hub/edit/master/docs/changelog.md" class="icon icon-github"> Edit on GitHub</a>
+    </li>
+  </ul>
+  <hr>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <div><h1 id="introduction">Introduction</h1>
+<p>This document describes the changes between the 2024-2025 releases of the CIDR Metagenomics Workflow and the NHS Respiratory Metagenomics Platform 'Agnes' release.</p>
+<p>See the table below for the versions compared in this document:</p>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>Previous version</th>
+<th>New release (Agnes)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CIDR Metagenomics workflow</td>
+<td>v3.4.0 - v3.8.0</td>
+<td>v3.8.3</td>
+</tr>
+<tr>
+<td>Organism Query</td>
+<td>v1.0 - v1.6.0</td>
+<td>v1.7.1</td>
+</tr>
+<tr>
+<td>Summary Report</td>
+<td>v1.0 - v1.3</td>
+<td>v1.4</td>
+</tr>
+</tbody>
+</table>
+<h1 id="metagenomics-workflow-performance-characteristics">Metagenomics workflow performance characteristics</h1>
+<p>The update brings about a number of improvements to the pipeline, this includes an expanded database to identify more organisms and reduce false-positive detections, a secondary classification method (using Organism Query (BLAST)) to analyse subsets of reads identified by the pipeline automatically, some ease-of-use improvements to the software GUI. It also allows the older version of the pipeline to work with the rollout by ONT of the new version of their GridION Q-line machines. </p>
+<p><strong>Key enhancements:</strong></p>
+<ol>
+<li>Improved frontend functionality for continuous service operation, with improved error recovery mechanisms to handle system crashes and user errors more gracefully.</li>
+<li>Automated secondary analysis of taxonomic classification results with Auto Query.</li>
+<li>Enhanced classification database with up-to-date taxonomy parsing, with additional virus, parasite, bacterial and fungal taxa.</li>
+</ol>
+<p><strong>Key limitations</strong></p>
+<ol>
+<li>Changes in the classification database result in both increases and decreases in scoring and resulting readcounts compared to previous version.</li>
+<li>The workflow requires greater compute resource to run. GridION users are limited to two concurrent analysis instances. (See 'Metagenomics workflow compute performance' section)</li>
+<li>Metagenomics 'report' directories must me bundled to retain full functionality. (See 'NHS Respiratory Metagenomics Platform SOP and Technical Information -&gt; Limitations -&gt; Report transmission' for more information)</li>
+</ol>
+<p>The table below describes an <em>in-silico</em> analysis featuring reads collected from GSTT clinical service which were taxonomically classified and confirmed through alignment and BLAST analyses. </p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Organism</th>
+<th>True reads</th>
+<th>Current version reads</th>
+<th>New version reads</th>
+<th>% change</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Enterobacter cloacae</td>
+<td>10664</td>
+<td>8836</td>
+<td>8830</td>
+<td>0%</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Pseudomonas aeruginosa</td>
+<td>10245</td>
+<td>8714</td>
+<td>8709</td>
+<td>0%</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Candida albicans</td>
+<td>10000</td>
+<td>9963</td>
+<td>9955</td>
+<td>0%</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Pneumocystis jirovecii</td>
+<td>10000</td>
+<td>9856</td>
+<td>9856</td>
+<td>0%</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Staphylococcus aureus</td>
+<td>9434</td>
+<td>9299</td>
+<td>9294</td>
+<td>0%</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Moraxella catarrhalis</td>
+<td>7707</td>
+<td>7362</td>
+<td>7362</td>
+<td>0%</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Haemophilus influenzae</td>
+<td>3845</td>
+<td>2544</td>
+<td>2875</td>
+<td>12%</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Streptococcus pneumoniae</td>
+<td>2421</td>
+<td>2349</td>
+<td>2245</td>
+<td>-5%</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Mycoplasma pneumoniae</td>
+<td>2038</td>
+<td>2017</td>
+<td>2019</td>
+<td>0%</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Aspergillus fumigatus</td>
+<td>287</td>
+<td>281</td>
+<td>281</td>
+<td>0%</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Coronavirus OC43</td>
+<td>218</td>
+<td>218</td>
+<td>218</td>
+<td>0%</td>
+</tr>
+<tr>
+<td>12</td>
+<td>SARS-CoV-2</td>
+<td>150</td>
+<td>149</td>
+<td>150</td>
+<td>1%</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Influenza A</td>
+<td>113</td>
+<td>59</td>
+<td>108</td>
+<td>45%</td>
+</tr>
+<tr>
+<td>14</td>
+<td>Human parainfluenza 1</td>
+<td>102</td>
+<td>102</td>
+<td>102</td>
+<td>0%</td>
+</tr>
+<tr>
+<td>15</td>
+<td>Human adenovirus C</td>
+<td>89</td>
+<td>87</td>
+<td>87</td>
+<td>0%</td>
+</tr>
+<tr>
+<td>16</td>
+<td>RSV</td>
+<td>88</td>
+<td>88</td>
+<td>88</td>
+<td>0%</td>
+</tr>
+<tr>
+<td>17</td>
+<td>Influenza B</td>
+<td>71</td>
+<td>65</td>
+<td>67</td>
+<td>3%</td>
+</tr>
+<tr>
+<td>18</td>
+<td>Metapneumovirus</td>
+<td>67</td>
+<td>22</td>
+<td>19</td>
+<td>-16%</td>
+</tr>
+<tr>
+<td>19</td>
+<td>Rhinovirus A</td>
+<td>66</td>
+<td>66</td>
+<td>66</td>
+<td>0%</td>
+</tr>
+<tr>
+<td>20</td>
+<td>Homo sapiens</td>
+<td>0</td>
+<td>0</td>
+<td>23</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>21</td>
+<td>Unclassified</td>
+<td>0</td>
+<td>167</td>
+<td>100</td>
+<td>-67%</td>
+</tr>
+<tr>
+<td>22</td>
+<td>Below threshold</td>
+<td>0</td>
+<td>1796</td>
+<td>1621</td>
+<td>-11%</td>
+</tr>
+</tbody>
+</table>
+<p>“True Reads” represent the number true representation of reads each organism in the sample. The current version represents 3.7.5 and the new version reads represent 3.8.3. The percentage change in reads is v3.8.3 compared to v3.7.5. </p>
+<p>The majority of organisms saw a small increase in organism reads. There were significant increases in the number of reads identified for H. influenzae and influenza A, and modest increases for SARS-CoV-2 and Influenza B.</p>
+<p>There was a small decrease in the number of S. pneumoniae reads identified, but this was within thresholds. There was a relatively large decrease in the number metapneumovirus reads detected, but this was only 3 reads in total so still within threshold. However, there are 67 metapneumovirus reads in the control sample and now only 19 are identified by the pipeline and this poor sensitivity for metapneumovirus should be documented. </p>
+<p>In addition, the current version of pipeline currently identified that there were no human reads in the sample, whereas this pipeline misclassifies 23 reads as human. This is extra misclassification needs to be monitored going forward. </p>
+<p>The increase in organism reads is reflected in the reduction of the overall number of unclassified reads and reads below threshold. </p>
+<h1 id="metagenomics-workflow-compute-performance">Metagenomics workflow compute performance</h1>
+<p>The addition of secondary classification processes (Auto Query) adds significant compute burden when generating HTML reports. We have optimised the workflow to run on GridION devices with resource for two concurrent analyses, exceding this without appropriate configuration will result in system instability. The figure below illustrates the turn-around time for single and dual instance scenarios each with 8 sample analses on each. The timespan covers the period between the sequencing acquisition timepoint elapsing and the generation of the eigth and final HTML report.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../img/turn_around_time.png" data-desc-position="bottom"><img alt="Metagenomics workflow turn around time" src="../img/turn_around_time.png"></a></p>
+<p>Legacy PDF publication, lacking Auto Query outputs have been retained and is staged before HTML reports and Auto Query processes are run. The turn around time for PDF reporting exceeds previous versions.</p>
+<h1 id="cidr-metagenomics-workflow-version-control-logs">CIDR Metagenomics Workflow - Version control logs</h1>
+<h2 id="cidr-metagenomics-workflow-v383-20012026">CIDR Metagenomics Workflow  v3.8.3 - 20/01/2026</h2>
+<ul>
+<li>Addition of new genomes and release of CIDR v16 classification database</li>
+</ul>
+<h2 id="cidr-metagenomics-workflow-v382-25092025">CIDR Metagenomics Workflow  v3.8.2 - 25/09/2025</h2>
+<h3 id="new-features">New Features</h3>
+<ul>
+<li>Implementation of new anonymisation routine: <ul>
+<li>Encryption yields study number</li>
+<li>Data saved in secure lookup table for later queries</li>
+<li>User password support</li>
+</ul>
+</li>
+<li>Metagenomics Launcher:<ul>
+<li>Toggle force encryption prompts</li>
+<li>Credits</li>
+<li>Legacy data ingest for controls</li>
+</ul>
+</li>
+<li>Added support for Auto Query resource handling in snakemake</li>
+<li>Harmonised NCBI taxdmp across all taxonomy processes across all tools</li>
+<li>Auto Query BLAST parameterisation</li>
+<li>Move summary report to new container</li>
+</ul>
+<h3 id="bug-fixes">Bug Fixes</h3>
+<ul>
+<li>Recycle bin existence support check</li>
+<li>Updated <code>taxonomy</code> on pip to fix new NCBI taxonomy root bug - required rust - significant changes to container definition made to facilitate</li>
+</ul>
+<h3 id="breaking-changes">Breaking Changes</h3>
+<ul>
+<li>3.8.1 anonymisation not compatible</li>
+</ul>
+<h3 id="dependencies">Dependencies</h3>
+<ul>
+<li>'cmg' conda environemnt</li>
+<li>'ref' directory structure</li>
+<li>metagenomics_config.yaml </li>
+</ul>
+<h3 id="security">Security</h3>
+<ul>
+<li>Added user password database protection:<ul>
+<li>Best practice encryption, authentication, storage and memory handling</li>
+<li>Automatic IV generation for each encryption</li>
+</ul>
+</li>
+</ul>
+<h3 id="notes">Notes</h3>
+<ul>
+<li>Encrypted anonymised database had no backup solution. If password/salt is lost or database corrupted then the data is lost.</li>
+<li>The 'Agnes' label marks the winter 2025 major release of the CIDR workflow. She was the matron of St Thomas' Hospital 1580-1583. Names for subsequent release will be sourced similarly. </li>
+</ul>
+<h2 id="cidr-metagenomics-workflow-v381-12072025">CIDR Metagenomics Workflow  v3.8.1 - 12/07/2025</h2>
+<h3 id="new-features_1">New Features</h3>
+<ul>
+<li>Config file now under version control</li>
+<li>New compressed <code>centrifuge_raw_filtered.tsv</code> yielding a threshold filtered output for downstream applications</li>
+<li>Robust handling for QC, parsing and reporting.</li>
+<li>Added database version to reports</li>
+<li>HTML reporting feature with bootstrap grid layout, accordions</li>
+<li>Auto query BLAST analysis added to backend and reporting</li>
+<li>Tabulated Auto Query data dumped to <code>files</code> directory  </li>
+<li>Italic taxa on reports</li>
+<li>Anonymisation and deanonymisation tools added</li>
+<li>Summary report upgrades:<ul>
+<li>Missing data handling</li>
+<li>Auto Query columns</li>
+</ul>
+</li>
+<li>Launcher column configuration moved to YAML file</li>
+<li>Summary report launcher:<ul>
+<li>Complete UI rebuild with more intuitive design</li>
+<li>0.0 default threshold</li>
+<li>Search functionality</li>
+<li>Configure input results</li>
+<li>Paste box replacing sample list import</li>
+<li>Status indicator</li>
+<li>Improved error handling</li>
+<li>Missing sample detection</li>
+</ul>
+</li>
+<li>Moved mSCAPE launcher to separate container</li>
+</ul>
+<h3 id="bug-fixes_1">Bug Fixes</h3>
+<ul>
+<li>100% human datasets generate reports instead of crashing</li>
+<li>All int metrics shown as such</li>
+<li>configurable timezone to fix 0.5 hr issue</li>
+<li>Improved threading in summary report to prevent unresponsive activity</li>
+</ul>
+<h3 id="breaking-changes_1">Breaking Changes</h3>
+<ul>
+<li>Metagenomics config renamed for version control</li>
+<li>mSCAPE links</li>
+</ul>
+<h3 id="dependencies_1">Dependencies</h3>
+<ul>
+<li>'cmg' conda environemnt</li>
+<li>'ref' directory structure</li>
+<li>metagenomics_config.yaml </li>
+</ul>
+<h3 id="security_1">Security</h3>
+<ul>
+<li>Anonymisation functions added using encryption functions with constant IV. </li>
+<li>Encryption keys stored in plaintext</li>
+</ul>
+<h3 id="notes_1">Notes</h3>
+<ul>
+<li>Backwards compatibility for summary report added </li>
+</ul>
+<h2 id="cidr-metagenomics-workflow-v380-06012025">CIDR Metagenomics Workflow  v3.8.0 -  06/01/2025</h2>
+<h3 id="new-features_2">New Features</h3>
+<ul>
+<li>SQL ingest features for loading run data from Gourami on Q-line V1.1 devices</li>
+</ul>
+<h3 id="bug-fixes_2">Bug Fixes</h3>
+<ul>
+<li>None</li>
+</ul>
+<h3 id="breaking-changes_2">Breaking Changes</h3>
+<ul>
+<li>Q-line v 1.1 can not use the <em>in-silico</em> control dataset for workflow validation.</li>
+</ul>
+<h3 id="dependencies_2">Dependencies</h3>
+<ul>
+<li>'cmg' conda environemnt</li>
+<li>'ref' directory structure</li>
+<li>metagenomics_config.yaml </li>
+</ul>
+<h3 id="security_2">Security</h3>
+<ul>
+<li>None</li>
+</ul>
+<h3 id="notes_2">Notes</h3>
+<ul>
+<li>None</li>
+</ul>
+<h2 id="cidr-metagenomics-workflow-v376-09122024">CIDR Metagenomics Workflow  v3.7.6 - 09/12/2024</h2>
+<h3 id="new-features_3">New Features</h3>
+<p>Overhaul of mSCAPE uploader to improve UX:</p>
+<ul>
+<li>Better table loading and updating</li>
+<li>Improved threading in app. Less freezing during operations/loading.</li>
+<li>Configuration path updates</li>
+</ul>
+<h3 id="bug-fixes_3">Bug Fixes</h3>
+<ul>
+<li>FASTQ runID is no longer positional</li>
+</ul>
+<h3 id="breaking-changes_3">Breaking Changes</h3>
+<ul>
+<li>None</li>
+</ul>
+<h3 id="dependencies_3">Dependencies</h3>
+<ul>
+<li>'cmg' conda environemnt</li>
+<li>'ref' directory structure</li>
+<li>metagenomics_config.yaml </li>
+</ul>
+<h3 id="security_3">Security</h3>
+<ul>
+<li>None</li>
+</ul>
+<h3 id="notes_3">Notes</h3>
+<ul>
+<li>None</li>
+</ul>
+<h2 id="cidr-metagenomics-workflow-v375-01092024">CIDR Metagenomics Workflow  v3.7.5 - 01/09/2024</h2>
+<h3 id="new-features_4">New Features</h3>
+<ul>
+<li>UX improvements to the Metagenomics Launcher</li>
+<li>Added workflow version to report</li>
+<li>Templates, dependencies and configs are not sourced from outside of the container. </li>
+<li>Summary Report moved inside the main container.</li>
+<li>mSCAPE uploader added to the main container.</li>
+<li>Added barcode 12/12a fix</li>
+<li>'Notes' function added to reports.</li>
+</ul>
+<h3 id="bug-fixes_4">Bug Fixes</h3>
+<ul>
+<li>Fixed date format on reports</li>
+<li>Strengthened read transfer against 0.5 hr bug</li>
+</ul>
+<h3 id="breaking-changes_4">Breaking Changes</h3>
+<ul>
+<li>None</li>
+</ul>
+<h3 id="dependencies_4">Dependencies</h3>
+<ul>
+<li>'cmg' conda environemnt</li>
+<li>'ref' directory structure</li>
+<li>metagenomics_config.yaml </li>
+</ul>
+<h3 id="security_4">Security</h3>
+<ul>
+<li>None</li>
+</ul>
+<h3 id="notes_4">Notes</h3>
+<ul>
+<li>None</li>
+</ul>
+<h2 id="cidr-metagenomics-workflow-v370-10072024">CIDR Metagenomics Workflow v3.7.0 - 10/07/2024</h2>
+<h3 id="new-features_5">New Features</h3>
+<ul>
+<li>Updated CIDR Centrifuge database to <code>centrifuge_DW_v8</code></li>
+</ul>
+<h3 id="bug-fixes_5">Bug Fixes</h3>
+<ul>
+<li>None</li>
+</ul>
+<h3 id="breaking-changes_5">Breaking Changes</h3>
+<ul>
+<li>None</li>
+</ul>
+<h3 id="dependencies_5">Dependencies</h3>
+<ul>
+<li>'cmg' conda environemnt</li>
+<li>'ref' directory structure</li>
+<li>metagenomics_config.yaml </li>
+</ul>
+<h3 id="security_5">Security</h3>
+<ul>
+<li>None</li>
+</ul>
+<h3 id="notes_5">Notes</h3>
+<ul>
+<li>None</li>
+</ul>
+<h2 id="cidr-metagenomics-workflow-v360-01072024">CIDR Metagenomics Workflow v3.6.0 - 01/07/2024</h2>
+<h3 id="new-features_6">New Features</h3>
+<ul>
+<li>Updated CIDR Centrifuge database to <code>centrifuge_DW_v7</code></li>
+</ul>
+<h3 id="bug-fixes_6">Bug Fixes</h3>
+<ul>
+<li>None</li>
+</ul>
+<h3 id="breaking-changes_6">Breaking Changes</h3>
+<ul>
+<li>None</li>
+</ul>
+<h3 id="dependencies_6">Dependencies</h3>
+<ul>
+<li>'cmg' conda environemnt</li>
+<li>'ref' directory structure</li>
+<li>metagenomics_config.yaml </li>
+</ul>
+<h3 id="security_6">Security</h3>
+<ul>
+<li>None</li>
+</ul>
+<h3 id="notes_6">Notes</h3>
+<ul>
+<li>None</li>
+</ul>
+<h2 id="cidr-metagenomics-workflow-v350-05052024">CIDR Metagenomics Workflow v3.5.0 - 05/05/2024</h2>
+<h3 id="new-features_7">New Features</h3>
+<ul>
+<li>Updated environment paths with the new <code>./metagenomics/db</code> root directory.</li>
+<li>Added a 'force' checkbox in the launcher to pass -force to Snakemake. Overwrites existing outputs for aborted runs.</li>
+<li>Updated report headers for clarity</li>
+<li>Implemented seqkit to parse human read ids</li>
+</ul>
+<h3 id="bug-fixes_7">Bug Fixes</h3>
+<ul>
+<li>Assorted pandas slice error fixes</li>
+<li>Fixing total readcount to include viral</li>
+</ul>
+<h3 id="breaking-changes_7">Breaking Changes</h3>
+<h3 id="dependencies_7">Dependencies</h3>
+<ul>
+<li>'cmg' conda environemnt</li>
+<li>'ref' directory structure</li>
+<li>metagenomics_config.yaml </li>
+</ul>
+<h3 id="security_7">Security</h3>
+<ul>
+<li>None</li>
+</ul>
+<h3 id="notes_7">Notes</h3>
+<p>None</p>
+<h2 id="cidr-metagenomics-workflow-v340-04042024">CIDR Metagenomics Workflow v3.4.0 - 04/04/2024</h2>
+<h3 id="new-features_8">New Features</h3>
+<ul>
+<li>GUI Launcher - tkinter interface. Provides sample sheet and config variables to the snakemake workflow.
+The launcher can be configured through the <code>./metagenomics/configs/metagenomics_config.yaml</code>. Currently works on a single thread, meaning operation freezes after snakemake is spawned. </li>
+<li>Implementation of a dynamic centrifuge score filtering system. Configured in the <code>./metagenomics/db/ref/thresholds</code> directory. The priority of lineages is defined in <code>ranking.txt</code></li>
+<li>mSCAPE upload specification compatibility added.</li>
+<li>Name Replacement: a simple lookup table to replace taxon names for report rendering. <code>metagenomics1/db/ref/reporting_name_replacement_list.csv</code></li>
+<li>Human read proportion reported on the QC section of the report.</li>
+<li>New human read removal method. Deprecating minimap2 method for all-in-one taxonomic classification.</li>
+<li>Output compression for <code>centrifuge_raw.tsv</code> and <code>microbial.fastq.gz</code>.</li>
+</ul>
+<h3 id="bug-fixes_8">Bug Fixes</h3>
+<ul>
+<li>assorted pandas slice error fixes</li>
+<li>abricate quiet mode - stderr dumping</li>
+<li>dev debug printing toggled</li>
+</ul>
+<h3 id="breaking-changes_8">Breaking Changes</h3>
+<ul>
+<li>Name replacement interferes with Organism Query lookups.</li>
+</ul>
+<h3 id="dependencies_8">Dependencies</h3>
+<ul>
+<li>'cmg' conda environemnt</li>
+<li>'ref' directory structure</li>
+<li>metagenomics_config.yaml </li>
+</ul>
+<h3 id="security_8">Security</h3>
+<ul>
+<li>None</li>
+</ul>
+<h3 id="notes_8">Notes</h3>
+<ul>
+<li>Internal development build</li>
+</ul>
+<h1 id="references">References</h1>
+<p>For a full list of dependencies, visit our GitHub: https://github.com/GSTT-CIDR</p>
+<p>Kim D, Song L, Breitwieser FP, Salzberg SL. Centrifuge: rapid and sensitive classification of metagenomic sequences. Genome Res. 2016;26(12):1721-1729. doi:10.1101/gr.210641.116</p>
+<p>Madden, T. (2013). The BLAST sequence analysis tool. The NCBI handbook, 2(5), 425-436</p>
+<p>Scagaire, Andrew J Page, Thanh Le Viet, Justin O'Grady https://github.com/quadram-institute-bioscience/scagaire</p>
+<p>Seemann T, Abricate, Github https://github.com/tseemann/abricate</p>
+<p>CARD - doi:10.1093/nar/gkac920</p>
+<p>VFDB - doi:10.1093/nar/gkv1239</p></div>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../validation_outline/" class="btn btn-neutral float-left" title="Validation outline"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../bioinformatics_outline/" class="btn btn-neutral float-right" title="Overview">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+        <span>
+          <a href="https://github.com/GSTT-CIDR/network_hub" class="fa fa-github" style="color: #fcfcfc"> GitHub</a>
+        </span>
+    
+    
+      <span><a href="../validation_outline/" style="color: #fcfcfc">« Previous</a></span>
+    
+    
+      <span><a href="../bioinformatics_outline/" style="color: #fcfcfc">Next »</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../assets/js/version-select-fix.js"></script>
+      <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+      <script src="https://cdn.datatables.net/2.2.2/js/dataTables.min.js"></script>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/jvectormap/2.0.5/jquery-jvectormap.js"></script>
+      <script src="../assets/js/jquery-jvectormap.js"></script>
+      <script src="../assets/js/jquery-mousewheel.js"></script>
+      <script src="../assets/js/jvectormap.js"></script>
+      <script src="../assets/js/abstract-element.js"></script>
+      <script src="../assets/js/abstract-canvas-element.js"></script>
+      <script src="../assets/js/abstract-shape-element.js"></script>
+      <script src="../assets/js/svg-element.js"></script>
+      <script src="../assets/js/svg-group-element.js"></script>
+      <script src="../assets/js/svg-canvas-element.js"></script>
+      <script src="../assets/js/svg-shape-element.js"></script>
+      <script src="../assets/js/svg-path-element.js"></script>
+      <script src="../assets/js/svg-circle-element.js"></script>
+      <script src="../assets/js/svg-image-element.js"></script>
+      <script src="../assets/js/svg-text-element.js"></script>
+      <script src="../assets/js/vml-element.js"></script>
+      <script src="../assets/js/vml-group-element.js"></script>
+      <script src="../assets/js/vml-canvas-element.js"></script>
+      <script src="../assets/js/vml-shape-element.js"></script>
+      <script src="../assets/js/vml-path-element.js"></script>
+      <script src="../assets/js/vml-circle-element.js"></script>
+      <script src="../assets/js/vml-image-element.js"></script>
+      <script src="../assets/js/map-object.js"></script>
+      <script src="../assets/js/region.js"></script>
+      <script src="../assets/js/marker.js"></script>
+      <script src="../assets/js/vector-canvas.js"></script>
+      <script src="../assets/js/simple-scale.js"></script>
+      <script src="../assets/js/ordinal-scale.js"></script>
+      <script src="../assets/js/numeric-scale.js"></script>
+      <script src="../assets/js/color-scale.js"></script>
+      <script src="../assets/js/legend.js"></script>
+      <script src="../assets/js/data-series.js"></script>
+      <script src="../assets/js/proj.js"></script>
+      <script src="../assets/js/map.js"></script>
+      <script src="../assets/js/uk_mill.js"></script>
+      <script src="../js/version-select.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+
+
+<script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+</script></body></html>
